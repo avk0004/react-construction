@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-sand: #ECE6DE;
+    --bg-dark: #141413;
+    --charcoal: #181716;
+    --terracotta: #9E6945;
+    --border-line: #D6CEC2;
+  }
+
+  body {
+    background-color: var(--bg-sand);
+    color: var(--charcoal);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom Architectural Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ECE6DE;
+}
+::-webkit-scrollbar-thumb {
+  background: #9E6945;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7D4F31;
+}
+
+/* Custom Glassmorphic Card */
+.glass-panel {
+  background: rgba(236, 230, 222, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(20, 20, 19, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Architectural Fine Lines */
+.arch-grid-line {
+  background: linear-gradient(to bottom, #D6CEC2 0%, rgba(214, 206, 194, 0.3) 100%);
+}
+
+/* Magnetic hover transition */
+.magnetic-btn {
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.3s ease;
+}
